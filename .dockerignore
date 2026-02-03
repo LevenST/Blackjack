@@ -1,0 +1,12 @@
+.git
+.gitignore
+*.log
+*.tmp
+.DS_Store
+__MACOSX
+.idea
+*.iml
+target/
+build/
+out/
+*.class
